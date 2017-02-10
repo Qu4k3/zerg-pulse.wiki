@@ -6,6 +6,7 @@ Tareas pendientes:
 * Pack de recarga -> hexagono (falta a implementar)
 
 * Colisión fin de mundo
+* Colosión entre jugadores ? <- a determinar
 * 'Camara' que sigue al jugador
 
 * Habilidad 'Pulso' al pulsar una tecla, eliminar todos los zergs en un radio 'r' y aumentar score
@@ -14,3 +15,8 @@ Tareas pendientes:
 * 'IA': los zergs siempre estarán en movimiento. Perseguirán al jugador más cercano. Si un jugador arrastra una gran cantidad de zergs y pasa cerca de otro jugador, estos empezarán a seguir al nuevo jugador.
 * 2 tipos de zergs: normales y rápidos.
 
+
+### Puntos curiosos del juego
+* Los zergs rápidos forzarán al jugador a gastar el pulso -> gestión del entorno y habilidades
+
+* Los jugadores pueden molestar y cortar el paso de otros jugadores atrayendo sus zergs hacia estos
