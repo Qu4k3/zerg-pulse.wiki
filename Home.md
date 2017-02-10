@@ -1,6 +1,4 @@
-Welcome to the zerg-pulse wiki!
-
-Proyecto en vivo: http://zerg-pulse.herokuapp.com
+### Proyecto en vivo: http://zerg-pulse.herokuapp.com
 
 Tareas pendientes:
 * ~~Player -> circulo~~
