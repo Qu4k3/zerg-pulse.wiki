@@ -11,6 +11,6 @@ Tareas pendientes:
 * Habilidad 'Pulso' al pulsar una tecla, eliminar todos los zergs en un radio 'r' y aumentar score
 * Habilidad 'Invulnerable' al recoger unos 'packs' la barra se recarga entre un 18% y 25%, una vez cargada, al pulsar una tecla el jugador pasará a ser invisible/invulnerable (atravesar zergs sin ser dañado) durante 'x' segundos
 
-* 'IA': los zergs siempre estarán en movimiento. Perseguirán al jugador más cercano.
+* 'IA': los zergs siempre estarán en movimiento. Perseguirán al jugador más cercano. Si un jugador arrastra una gran cantidad de zergs y pasa cerca de otro jugador, estos empezarán a seguir al nuevo jugador.
 * 2 tipos de zergs: normales y rápidos.
 
