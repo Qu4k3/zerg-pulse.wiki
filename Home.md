@@ -2,8 +2,8 @@
 
 Tareas pendientes:
 * ~~Player -> circulo~~
-* Zergs -> triangulos que rotan a velocidad y dirección aleatoria o **circulos**
-* Pack de recarga -> hexagono (falta a implementar)
+* ~~Zergs -> triangulos que rotan a velocidad y dirección aleatoria o **circulos**~~
+* ~~Pack de recarga -> hexagono~~ (falta a implementar)
 
 * Colisión fin de mundo
 * Colosión entre jugadores ? <- a determinar
